@@ -3803,16 +3803,16 @@
         },
         {
             "name": "spatie/browsershot",
-            "version": "5.5.1",
+            "version": "5.5.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/browsershot.git",
-                "reference": "90a4dbabc71406a6f41f21d8ec9c5aa53969efc4"
+                "reference": "1a08cdbf939d7fcdcb578161f4e39eaeb8f37e32"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/browsershot/zipball/90a4dbabc71406a6f41f21d8ec9c5aa53969efc4",
-                "reference": "90a4dbabc71406a6f41f21d8ec9c5aa53969efc4",
+                "url": "https://api.github.com/repos/spatie/browsershot/zipball/1a08cdbf939d7fcdcb578161f4e39eaeb8f37e32",
+                "reference": "1a08cdbf939d7fcdcb578161f4e39eaeb8f37e32",
                 "shasum": ""
             },
             "require": {
@@ -3859,7 +3859,7 @@
                 "webpage"
             ],
             "support": {
-                "source": "https://github.com/spatie/browsershot/tree/5.5.1"
+                "source": "https://github.com/spatie/browsershot/tree/5.5.2"
             },
             "funding": [
                 {
@@ -3867,7 +3867,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-23T14:34:09+00:00"
+            "time": "2026-11-30T12:09:26+00:00"
         },
         {
             "name": "spatie/flare-client-php",
